@@ -14,12 +14,23 @@ export function Header({ data }: HeaderProps) {
   const [activeHash, setActiveHash] = useState<string>('#hero');
   const [drawerOpen, setDrawerOpen] = useState<boolean>(false);
 
+  const ctaHash = data.cta.href.replace(/^\//, '');
+
   useEffect(() => {
-    const sectionIds = data.menu
+    const menuIds = data.menu
       .map((item) => item.href.replace(/^\/?#/, ''))
       .filter(Boolean);
+    const ctaId = ctaHash.replace(/^#/, '');
+    const sectionIds = ctaId && !menuIds.includes(ctaId) ? [...menuIds, ctaId] : menuIds;
 
     const handleScroll = () => {
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+      if (atBottom && ctaId) {
+        setActiveHash(`#${ctaId}`);
+        return;
+      }
+
       const scrollY = window.scrollY + 140;
       let current = sectionIds[0] || 'hero';
 
@@ -35,7 +46,9 @@ export function Header({ data }: HeaderProps) {
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [data.menu]);
+  }, [data.menu, ctaHash]);
+
+  const isCtaActive = activeHash === ctaHash;
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-[var(--color-border)] bg-[var(--color-card)]">
@@ -80,7 +93,11 @@ export function Header({ data }: HeaderProps) {
         <div className="flex items-center gap-3">
           <Link
             href={data.cta.href}
-            className="hidden rounded-md bg-[var(--color-primary)] px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[var(--color-primary-hover)] sm:inline-block"
+            className={`hidden rounded-md px-5 py-2.5 text-sm font-semibold transition-colors duration-200 sm:inline-block ${
+              isCtaActive
+                ? 'bg-[var(--color-accent)] text-[#111c15]'
+                : 'bg-[var(--color-primary)] text-white hover:bg-[var(--color-primary-hover)]'
+            }`}
           >
             {data.cta.label}
           </Link>
@@ -98,7 +115,7 @@ export function Header({ data }: HeaderProps) {
       </div>
 
       {drawerOpen && (
-        <div className="border-t border-[var(--color-border)] bg-[var(--color-card)] px-4 py-4 lg:hidden">
+        <div className="absolute left-0 right-0 top-full z-50 border-t border-[var(--color-border)] bg-[var(--color-card)] px-4 py-4 shadow-lg lg:hidden">
           <nav className="flex flex-col divide-y divide-[var(--color-border)]">
             {data.menu.map((item, idx) => {
               const itemHash = item.href.replace(/^\//, '');
@@ -108,7 +125,7 @@ export function Header({ data }: HeaderProps) {
                   key={`${item.id}-mobile-${idx}`}
                   href={item.href}
                   onClick={() => setDrawerOpen(false)}
-                  className={`py-3 text-base font-medium ${
+                  className={`py-3 text-base font-semibold ${
                     isActive ? 'text-[var(--color-primary)]' : 'text-[var(--color-text)]'
                   }`}
                 >
@@ -120,7 +137,11 @@ export function Header({ data }: HeaderProps) {
           <Link
             href={data.cta.href}
             onClick={() => setDrawerOpen(false)}
-            className="mt-4 block w-full rounded-md bg-[var(--color-primary)] px-5 py-3 text-center text-sm font-semibold text-white"
+            className={`mt-4 block w-full rounded-md px-5 py-3 text-center text-sm font-semibold transition-colors ${
+              isCtaActive
+                ? 'bg-[var(--color-accent)] text-[#111c15]'
+                : 'bg-[var(--color-primary)] text-white'
+            }`}
           >
             {data.cta.label}
           </Link>
