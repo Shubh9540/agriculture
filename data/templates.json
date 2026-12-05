@@ -1,0 +1,514 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "DM Sans",
+      "displayFontFamily": "Fraunces",
+      "brandName": "VerdantHarvest"
+    },
+    "Footer": {
+      "logo": {
+        "src": "/main logo/footer logo.webp",
+        "alt": "VerdantHarvest Precision Agritech Logo",
+        "width": 210,
+        "height": 50
+      },
+      "summary": "VerdantHarvest partners with progressive farms and agricultural enterprises to restore soil vitality, optimize irrigation, and elevate seasonal crop yields sustainably.",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/#hero"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-services",
+          "label": "Services",
+          "href": "/#services"
+        },
+        {
+          "id": "fl-why",
+          "label": "Why Choose Us",
+          "href": "/#why-choose-us"
+        }
+      ],
+      "usefulLinksTitle": "Useful Links",
+      "usefulLinks": [
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-faq",
+          "label": "FAQ",
+          "href": "/#faq"
+        },
+        {
+          "id": "fl-contact",
+          "label": "Contact Us",
+          "href": "/#contact"
+        }
+      ],
+      "contactTitle": "Contact Info",
+      "phoneValue": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "emailValue": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "addressValue": "123 Main St, New York, NY, USA",
+      "copyrightText": "© 2026 VerdantHarvest. All Rights Reserved.",
+      "poweredByPrefix": "| Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByUrl": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "Agriculture": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "AgricultureHeader2": {
+              "logo": {
+                "src": "/main logo/header logo.webp",
+                "alt": "VerdantHarvest Precision Agritech Logo",
+                "width": 200,
+                "height": 47
+              },
+              "menu": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/#hero"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-services",
+                  "label": "Services",
+                  "href": "/#services"
+                },
+                {
+                  "id": "nav-why",
+                  "label": "Why Us",
+                  "href": "/#why-choose-us"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "Testimonials",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-faq",
+                  "label": "FAQ",
+                  "href": "/#faq"
+                }
+              ],
+              "cta": {
+                "label": "Contact Us",
+                "href": "/#contact"
+              },
+              "mobileMenuLabel": "Open navigation menu",
+              "mobileCloseLabel": "Close navigation menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "AgricultureHero2": {
+              "badge": "Sustainable Farming",
+              "title": "Growing Better",
+              "titleAccent": "Harvests Together",
+              "description": "We help farmers care for their soil, save water, and grow healthier crops every season with practical, hands-on support.",
+              "primaryCta": {
+                "label": "Our Services",
+                "href": "/#services"
+              },
+              "secondaryCta": {
+                "label": "Contact Us",
+                "href": "/#contact"
+              },
+              "slides": [
+                {
+                  "id": "hs-1",
+                  "image": "/images/agri-hero-harvest.jpg",
+                  "alt": "Lush green and golden farm fields under morning sunlight",
+                  "tag": "Healthy Crop Fields"
+                },
+                {
+                  "id": "hs-2",
+                  "image": "/images/agri-hero-fields.jpg",
+                  "alt": "Aerial view of green cultivated farm fields",
+                  "tag": "Field Monitoring"
+                },
+                {
+                  "id": "hs-3",
+                  "image": "/images/agri-hero-greenhouse.jpg",
+                  "alt": "Inside a bright greenhouse filled with healthy green plants",
+                  "tag": "Greenhouse Growing"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "AgricultureAboutUs2": {
+              "eyebrow": "About Us",
+              "title": "Working Side By Side With Farmers Every Season",
+              "description": "VerdantHarvest was started by field specialists and farm advisors who know that healthy land is the key to a good harvest.",
+              "secondaryDescription": "Whether you run a family orchard or a large grain farm, our team visits your fields in person to help improve soil quality, reduce water waste, and keep your crops thriving.",
+              "image": "/images/agri-about-agronomist.jpg",
+              "imageAlt": "Field specialist inspecting healthy green crops on a farm",
+              "pillars": [
+                {
+                  "id": "ap-1",
+                  "title": "Healthy Soil",
+                  "description": "Natural compost and cover crop plans that keep your soil rich and productive.",
+                  "icon": "leaf"
+                },
+                {
+                  "id": "ap-2",
+                  "title": "Water Savings",
+                  "description": "Simple watering schedules that give crops what they need without wasting water.",
+                  "icon": "droplet"
+                },
+                {
+                  "id": "ap-3",
+                  "title": "Right Seed Choice",
+                  "description": "Seed varieties chosen for your local weather, rainfall, and soil type.",
+                  "icon": "sun"
+                },
+                {
+                  "id": "ap-4",
+                  "title": "Quality Records",
+                  "description": "Clear farm records that make organic inspections and buyer sales easy.",
+                  "icon": "shield"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "AgricultureServices2": {
+              "eyebrow": "Our Services",
+              "title": "Practical Support From Planting To Harvest",
+              "description": "Everyday farm services designed to keep your soil healthy, save water, and improve every harvest.",
+              "ctaLabel": "Get Started",
+              "ctaHref": "/#contact",
+              "prevLabel": "Previous service",
+              "nextLabel": "Next service",
+              "items": [
+                {
+                  "id": "srv-1",
+                  "code": "01",
+                  "title": "Soil Testing & Care",
+                  "category": "Soil Care",
+                  "description": "Simple field soil tests and natural compost plans that bring life back to tired farmland.",
+                  "image": "/images/agri-service-soil.jpg",
+                  "imageAlt": "Young green crop seedling emerging from rich dark agricultural soil",
+                  "metric": "Healthier Soil"
+                },
+                {
+                  "id": "srv-2",
+                  "code": "02",
+                  "title": "Smart Watering Systems",
+                  "category": "Watering",
+                  "description": "Drip and sprinkler setups that water crops at the right time while cutting down water waste.",
+                  "image": "/images/agri-service-irrigation.jpg",
+                  "imageAlt": "Agricultural sprinkler irrigation system watering green crops",
+                  "metric": "Up to 38% Water Saved"
+                },
+                {
+                  "id": "srv-3",
+                  "code": "03",
+                  "title": "Drone Field Checks",
+                  "category": "Field Checks",
+                  "description": "Regular aerial photos of your fields so you can spot dry patches, pests, or weak crops early.",
+                  "image": "/images/agri-service-precision.jpg",
+                  "imageAlt": "Modern agricultural tractor operating across vibrant green farmland",
+                  "metric": "Weekly Updates"
+                },
+                {
+                  "id": "srv-4",
+                  "code": "04",
+                  "title": "Organic Farm Transition",
+                  "category": "Organic Farming",
+                  "description": "Step-by-step guidance to move your farm to chemical-free growing and pass organic inspections.",
+                  "image": "/images/agri-service-organic.jpg",
+                  "imageAlt": "Freshly harvested organic vegetables on a sustainable farm",
+                  "metric": "Full Support"
+                },
+                {
+                  "id": "srv-5",
+                  "code": "05",
+                  "title": "Greenhouse Growing",
+                  "category": "Greenhouse",
+                  "description": "Practical climate and watering setups for greenhouses so you can grow fresh produce all year.",
+                  "image": "/images/agri-service-greenhouse.jpg",
+                  "imageAlt": "Healthy tomatoes growing in rows inside a modern greenhouse",
+                  "metric": "Year-Round Crops"
+                },
+                {
+                  "id": "srv-6",
+                  "code": "06",
+                  "title": "Harvest Storage & Delivery",
+                  "category": "Storage",
+                  "description": "Clean grain storage, cold-chain handling, and reliable transport from your farm to market.",
+                  "image": "/images/agri-service-storage.jpg",
+                  "imageAlt": "Agricultural grain silos standing beside cultivated farmland",
+                  "metric": "Less Spoilage"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "AgricultureWhyChooseUs2": {
+              "eyebrow": "Why Choose Us",
+              "title": "Why Farmers Trust Us Year After Year",
+              "description": "We give honest, practical advice based on your own fields, not generic sales pitches.",
+              "primaryImage": "/images/agri-why-valley.jpg",
+              "primaryImageAlt": "Expansive green agricultural valley bathed in morning sunlight",
+              "secondaryImage": "/images/agri-why-hands.jpg",
+              "secondaryImageAlt": "Farmer hands cradling rich dark soil and a young green sprout",
+              "collageStat": {
+                "value": "3.2x",
+                "label": "Average Return Over Three Seasons"
+              },
+              "features": [
+                {
+                  "id": "wcu-1",
+                  "number": "01",
+                  "title": "Honest, Independent Advice",
+                  "description": "We do not take commissions on chemical sales. Every recommendation is made for your farm."
+                },
+                {
+                  "id": "wcu-2",
+                  "number": "02",
+                  "title": "Clear Field Updates",
+                  "description": "Check soil moisture, local weather, and crop notes in one simple place."
+                },
+                {
+                  "id": "wcu-3",
+                  "number": "03",
+                  "title": "Clean Farm Records",
+                  "description": "Keep easy logs of your soil care and water savings for buyers and inspections."
+                },
+                {
+                  "id": "wcu-4",
+                  "number": "04",
+                  "title": "Steady Harvest Planning",
+                  "description": "Know what to expect before harvest so you can plan storage and sales with confidence."
+                },
+                {
+                  "id": "wcu-5",
+                  "number": "05",
+                  "title": "Natural Soil Building",
+                  "description": "Use cover crops and farm compost to feed your soil without relying on heavy chemicals."
+                },
+                {
+                  "id": "wcu-6",
+                  "number": "06",
+                  "title": "Local Field Support",
+                  "description": "Our advisors know your region’s rainfall, frost dates, and local growing conditions."
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "AgricultureTestimonials2": {
+              "eyebrow": "Testimonials",
+              "title": "What Farmers Say About Working With Us",
+              "prevLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "items": [
+                {
+                  "id": "test-1",
+                  "quote": "After two seasons using their soil plan and drip watering schedule, our orchard used 36% less water and gave us our best almond harvest in fifteen years.",
+                  "name": "Marcus Whitaker",
+                  "role": "Farm Partner",
+                  "farm": "Suncrest Orchards",
+                  "region": "Central Valley",
+                  "avatar": "/images/agri-client-1.jpg",
+                  "rating": 5
+                },
+                {
+                  "id": "test-2",
+                  "quote": "Their field checks spotted a dry patch across our wheat fields weeks before any damage showed up. Fixing it early saved our whole harvest.",
+                  "name": "Elena Rostova",
+                  "role": "Farm Manager",
+                  "farm": "Prairie Crown Growers",
+                  "region": "Midwest Plains",
+                  "avatar": "/images/agri-client-2.jpg",
+                  "rating": 5
+                },
+                {
+                  "id": "test-3",
+                  "quote": "Moving 400 acres to organic farming felt overwhelming at first, but their team walked us through every step and helped us pass inspection.",
+                  "name": "David Alvarez",
+                  "role": "Owner",
+                  "farm": "Rio Verde Organics",
+                  "region": "Coastal Valley",
+                  "avatar": "/images/agri-client-3.jpg",
+                  "rating": 5
+                },
+                {
+                  "id": "test-4",
+                  "quote": "From greenhouse setup to cold storage, their team works right alongside ours. Produce stays fresher longer and waste has dropped sharply.",
+                  "name": "Hannah Lindqvist",
+                  "role": "Operations Lead",
+                  "farm": "Northstar Hydroponics",
+                  "region": "Great Lakes",
+                  "avatar": "/images/agri-client-4.jpg",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "AgricultureFaq2": {
+              "eyebrow": "FAQ",
+              "title": "Common Questions",
+              "description": "Simple answers to what farmers usually ask before working with us.",
+              "image": "/images/agri-faq-farm.jpg",
+              "imageAlt": "Agricultural tractor working across lush cultivated crop rows",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "What farm sizes and crops do you work with?",
+                  "answer": "We work with everything from 40-acre greenhouses and orchards to large grain, corn, soy, and vegetable farms. Every plan is adjusted to fit your land and crops."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "How soon will we see results on our farm?",
+                  "answer": "Watering upgrades usually cut water bills within the first 30 to 60 days. Soil health improvements build steadily over one to two growing seasons."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Do we need to buy new tractors or equipment?",
+                  "answer": "No. Our team works with the tractors, sprayers, and watering lines you already have on your farm."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Can you help us switch to organic farming?",
+                  "answer": "Yes. We guide you through cover crops, natural weed control, approved inputs, and the paperwork needed for organic certification."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "How does your pricing work?",
+                  "answer": "We offer clear seasonal pricing per acre or fixed project pricing for watering and greenhouse setups, with no hidden fees."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "AgricultureContact2": {
+              "eyebrow": "Contact Us",
+              "title": "Get In Touch With Our Team",
+              "description": "Have a question about your farm or need help with a project? Reach out by phone, email, or the form below.",
+              "hoursLabel": "Office Hours",
+              "hoursValue": "Mon – Sat · 7:00 AM – 6:00 PM",
+              "infoRows": [
+                {
+                  "id": "ci-phone",
+                  "label": "Phone",
+                  "value": "+1 00000 00000",
+                  "href": "tel:+10000000000",
+                  "type": "phone"
+                },
+                {
+                  "id": "ci-email",
+                  "label": "Email",
+                  "value": "info@xyz.com",
+                  "href": "mailto:info@xyz.com",
+                  "type": "email"
+                },
+                {
+                  "id": "ci-address",
+                  "label": "Address",
+                  "value": "123 Main St, New York, NY, USA",
+                  "href": "/#contact",
+                  "type": "address"
+                }
+              ],
+              "form": {
+                "heading": "Send Us a Message",
+                "subheading": "Fill out the form below and we will get back to you soon.",
+                "nameLabel": "Your Name",
+                "namePlaceholder": "Enter your name",
+                "emailLabel": "Email Address",
+                "emailPlaceholder": "you@example.com",
+                "acreageLabel": "Farm Size",
+                "acreagePlaceholder": "e.g. 200 acres",
+                "serviceLabel": "Service Needed",
+                "serviceOptions": [
+                  "Soil Testing & Care",
+                  "Smart Watering Systems",
+                  "Drone Field Checks",
+                  "Organic Farm Transition",
+                  "Greenhouse Growing",
+                  "Harvest Storage & Delivery"
+                ],
+                "messageLabel": "Message",
+                "messagePlaceholder": "Write your message here...",
+                "submitLabel": "Send Message",
+                "successTitle": "Message Sent",
+                "successMessage": "Thank you for contacting us. Our team will reply to you shortly.",
+                "resetLabel": "Send Another Message"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "AgricultureHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "AgricultureAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "AgricultureServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "AgricultureWhyChooseUs2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "AgricultureTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "AgricultureFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "AgricultureContact2"
+        }
+      ]
+    }
+  }
+}
